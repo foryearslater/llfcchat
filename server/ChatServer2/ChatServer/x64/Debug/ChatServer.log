@@ -1,0 +1,178 @@
+﻿  AsioIOServicePool.cpp
+  ChatGrpcClient.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\AsioIOServicePool.h(3,10): error C1083: 无法打开包括文件: “boost/asio.hpp”: No such file or directory
+  (编译源文件“AsioIOServicePool.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\ConfigMgr.h(3,10): error C1083: 无法打开包括文件: “boost/property_tree/ptree.hpp”: No such file or directory
+  (编译源文件“ChatGrpcClient.cpp”)
+  
+  ChatServer.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\CSession.h(2,10): error C1083: 无法打开包括文件: “boost/asio.hpp”: No such file or directory
+  (编译源文件“ChatServer.cpp”)
+  
+  ChatServiceImpl.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\CSession.h(2,10): error C1083: 无法打开包括文件: “boost/asio.hpp”: No such file or directory
+  (编译源文件“ChatServiceImpl.cpp”)
+  
+  ConfigMgr.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\ConfigMgr.h(3,10): error C1083: 无法打开包括文件: “boost/property_tree/ptree.hpp”: No such file or directory
+  (编译源文件“ConfigMgr.cpp”)
+  
+  CServer.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\CServer.h(2,10): error C1083: 无法打开包括文件: “boost/asio.hpp”: No such file or directory
+  (编译源文件“CServer.cpp”)
+  
+  CSession.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\CSession.h(2,10): error C1083: 无法打开包括文件: “boost/asio.hpp”: No such file or directory
+  (编译源文件“CSession.cpp”)
+  
+  LogicSystem.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\CSession.h(2,10): error C1083: 无法打开包括文件: “boost/asio.hpp”: No such file or directory
+  (编译源文件“LogicSystem.cpp”)
+  
+  message.grpc.pb.cc
+  message.pb.cc
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(884,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(1141,65): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(1363,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(1659,65): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(1901,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(1908,65): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(2195,70): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(2238,65): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(2245,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(2569,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(2576,70): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(2583,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(2823,69): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(2837,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3075,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3082,69): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3089,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3338,69): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3345,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3599,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3606,69): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3613,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3853,69): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(3860,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(4084,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(4091,69): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(4098,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(4342,69): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(4349,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(4853,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(4860,69): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\message.pb.cc(4867,67): warning C4244: “=”: 从“google::protobuf::uint64”转换到“google::protobuf::int32”，可能丢失数据
+  MsgNode.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MsgNode.h(5,10): error C1083: 无法打开包括文件: “boost/asio.hpp”: No such file or directory
+  (编译源文件“MsgNode.cpp”)
+  
+  MysqlDao.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(31,37): error C3083: “system_clock”:“::”左侧的符号必须是一种类型
+  (编译源文件“MysqlDao.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(31,51): error C2039: "now": 不是 "std::chrono" 的成员
+  (编译源文件“MysqlDao.cpp”)
+      D:\soft\visualstudio\VC\Tools\MSVC\14.43.34808\include\__msvc_chrono.hpp(286,11):
+      参见“std::chrono”的声明
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(31,51): error C3861: “now”: 找不到标识符
+  (编译源文件“MysqlDao.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(33,76): error C3536: “currentTime”: 初始化之前无法使用
+  (编译源文件“MysqlDao.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(33,40): error C2672: “std::chrono::duration_cast”: 未找到匹配的重载函数
+  (编译源文件“MysqlDao.cpp”)
+      D:\soft\visualstudio\VC\Tools\MSVC\14.43.34808\include\__msvc_chrono.hpp(87,19):
+      可能是“_To std::chrono::duration_cast(const std::chrono::duration<_Rep,_Period> &) noexcept(<expr>)”
+          D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(33,40):
+          “_To std::chrono::duration_cast(const std::chrono::duration<_Rep,_Period> &) noexcept(<expr>)”: 无法从“int”推导出“const std::chrono::duration<_Rep,_Period> &”的 模板 参数
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(54,16): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“MysqlDao.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(56,35): error C3083: “system_clock”:“::”左侧的符号必须是一种类型
+  (编译源文件“MysqlDao.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(56,49): error C2039: "now": 不是 "std::chrono" 的成员
+  (编译源文件“MysqlDao.cpp”)
+      D:\soft\visualstudio\VC\Tools\MSVC\14.43.34808\include\__msvc_chrono.hpp(286,11):
+      参见“std::chrono”的声明
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(56,49): error C3861: “now”: 找不到标识符
+  (编译源文件“MysqlDao.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(58,74): error C3536: “currentTime”: 初始化之前无法使用
+  (编译源文件“MysqlDao.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(58,38): error C2672: “std::chrono::duration_cast”: 未找到匹配的重载函数
+  (编译源文件“MysqlDao.cpp”)
+      D:\soft\visualstudio\VC\Tools\MSVC\14.43.34808\include\__msvc_chrono.hpp(87,19):
+      可能是“_To std::chrono::duration_cast(const std::chrono::duration<_Rep,_Period> &) noexcept(<expr>)”
+          D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(58,38):
+          “_To std::chrono::duration_cast(const std::chrono::duration<_Rep,_Period> &) noexcept(<expr>)”: 无法从“int”推导出“const std::chrono::duration<_Rep,_Period> &”的 模板 参数
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\ConfigMgr.h(3,10): error C1083: 无法打开包括文件: “boost/property_tree/ptree.hpp”: No such file or directory
+  (编译源文件“MysqlDao.cpp”)
+  
+  MysqlMgr.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(31,37): error C3083: “system_clock”:“::”左侧的符号必须是一种类型
+  (编译源文件“MysqlMgr.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(31,51): error C2039: "now": 不是 "std::chrono" 的成员
+  (编译源文件“MysqlMgr.cpp”)
+      D:\soft\visualstudio\VC\Tools\MSVC\14.43.34808\include\__msvc_chrono.hpp(286,11):
+      参见“std::chrono”的声明
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(31,51): error C3861: “now”: 找不到标识符
+  (编译源文件“MysqlMgr.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(33,76): error C3536: “currentTime”: 初始化之前无法使用
+  (编译源文件“MysqlMgr.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(33,40): error C2672: “std::chrono::duration_cast”: 未找到匹配的重载函数
+  (编译源文件“MysqlMgr.cpp”)
+      D:\soft\visualstudio\VC\Tools\MSVC\14.43.34808\include\__msvc_chrono.hpp(87,19):
+      可能是“_To std::chrono::duration_cast(const std::chrono::duration<_Rep,_Period> &) noexcept(<expr>)”
+          D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(33,40):
+          “_To std::chrono::duration_cast(const std::chrono::duration<_Rep,_Period> &) noexcept(<expr>)”: 无法从“int”推导出“const std::chrono::duration<_Rep,_Period> &”的 模板 参数
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(54,16): warning C4267: “初始化”: 从“size_t”转换到“int”，可能丢失数据
+  (编译源文件“MysqlMgr.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(56,35): error C3083: “system_clock”:“::”左侧的符号必须是一种类型
+  (编译源文件“MysqlMgr.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(56,49): error C2039: "now": 不是 "std::chrono" 的成员
+  (编译源文件“MysqlMgr.cpp”)
+      D:\soft\visualstudio\VC\Tools\MSVC\14.43.34808\include\__msvc_chrono.hpp(286,11):
+      参见“std::chrono”的声明
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(56,49): error C3861: “now”: 找不到标识符
+  (编译源文件“MysqlMgr.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(58,74): error C3536: “currentTime”: 初始化之前无法使用
+  (编译源文件“MysqlMgr.cpp”)
+  
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(58,38): error C2672: “std::chrono::duration_cast”: 未找到匹配的重载函数
+  (编译源文件“MysqlMgr.cpp”)
+      D:\soft\visualstudio\VC\Tools\MSVC\14.43.34808\include\__msvc_chrono.hpp(87,19):
+      可能是“_To std::chrono::duration_cast(const std::chrono::duration<_Rep,_Period> &) noexcept(<expr>)”
+          D:\llfcchat-master\llfcchat-master\server\ChatServer2\MysqlDao.h(58,38):
+          “_To std::chrono::duration_cast(const std::chrono::duration<_Rep,_Period> &) noexcept(<expr>)”: 无法从“int”推导出“const std::chrono::duration<_Rep,_Period> &”的 模板 参数
+  
+  RedisMgr.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\RedisMgr.h(3,10): error C1083: 无法打开包括文件: “hiredis.h”: No such file or directory
+  (编译源文件“RedisMgr.cpp”)
+  
+  StatusGrpcClient.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\ConfigMgr.h(3,10): error C1083: 无法打开包括文件: “boost/property_tree/ptree.hpp”: No such file or directory
+  (编译源文件“StatusGrpcClient.cpp”)
+  
+  UserMgr.cpp
+D:\llfcchat-master\llfcchat-master\server\ChatServer2\CSession.h(2,10): error C1083: 无法打开包括文件: “boost/asio.hpp”: No such file or directory
+  (编译源文件“UserMgr.cpp”)
+  
+  正在生成代码...
